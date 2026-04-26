@@ -1,0 +1,23 @@
+{
+  "name": "gorunner-extension-dist",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dist-only bootstrap for GoRunner browser extension",
+  "type": "module",
+  "scripts": {
+    "clean": "node -e \"import('node:fs/promises').then(fs=>fs.rm('dist',{recursive:true,force:true}))\"",
+    "build": "node scripts/build.mjs",
+    "lint": "web-ext lint --source-dir dist",
+    "prepare": "npm run build",
+    "run:firefox": "web-ext run --source-dir dist",
+    "run:chromium": "web-ext run --source-dir dist --target chromium",
+    "package": "web-ext build --source-dir dist --artifacts-dir artifacts --overwrite-dest",
+    "start": "npm run run:firefox"
+  },
+  "devDependencies": {
+    "web-ext": "^8.8.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

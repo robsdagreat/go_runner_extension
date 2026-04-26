@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "GoRunner — In-Browser Go Playground",
+  "version": "0.1.0",
+  "description": "Run Go code instantly while browsing. No tab switching, no setup.",
+  "action": {
+    "default_title": "Open GoRunner"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["storage", "activeTab", "scripting", "sidePanel"],
+  "host_permissions": ["https://play.golang.org/*"],
+  "side_panel": {
+    "default_path": "sidebar.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "gorunner@extension",
+      "strict_min_version": "109.0"
+    }
+  }
+}

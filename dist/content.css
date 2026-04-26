@@ -1,0 +1,37 @@
+/* GoRunner injected styles */
+.gorunner-run-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #00d4aa;
+  background: rgba(0, 212, 170, 0.08);
+  border: 1px solid rgba(0, 212, 170, 0.35);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 9999;
+  backdrop-filter: blur(4px);
+}
+
+.gorunner-run-btn:hover {
+  background: rgba(0, 212, 170, 0.18);
+  border-color: rgba(0, 212, 170, 0.7);
+  box-shadow: 0 0 12px rgba(0, 212, 170, 0.2);
+  transform: translateY(-1px);
+}
+
+.gorunner-run-btn:active {
+  transform: translateY(0);
+}
+
+.gorunner-icon {
+  font-size: 9px;
+}

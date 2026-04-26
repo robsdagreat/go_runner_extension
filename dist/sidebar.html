@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GoRunner</title>
+  <link rel="stylesheet" href="sidebar.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <div class="logo">
+        <span class="logo-bracket">{</span>
+        <span class="logo-text">Go</span>
+        <span class="logo-accent">Runner</span>
+        <span class="logo-bracket">}</span>
+      </div>
+      <div class="header-actions">
+        <button id="btn-clear-history" class="icon-btn" title="Clear history">⌫</button>
+        <button id="btn-new" class="icon-btn" title="New snippet">＋</button>
+      </div>
+    </header>
+
+    <div class="editor-section">
+      <div class="editor-toolbar">
+        <span class="file-label">main.go</span>
+        <button id="btn-run" class="run-btn">
+          <span class="run-icon">▶</span>
+          <span class="run-text">Run</span>
+          <span class="run-kbd">⌘↵</span>
+        </button>
+      </div>
+      <textarea id="code-editor" class="editor-container" spellcheck="false" aria-label="Go code editor"></textarea>
+    </div>
+
+    <div class="output-section">
+      <div class="output-toolbar">
+        <span class="output-label">Output</span>
+        <span id="exec-meta" class="exec-meta"></span>
+        <button id="btn-copy-output" class="icon-btn small" title="Copy output">⎘</button>
+      </div>
+      <div id="output-display" class="output-display">
+        <div class="output-placeholder">
+          <span class="ph-icon">⚡</span>
+          <span>Hit <strong>Run</strong> to execute your Go code</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="history-section" id="history-section">
+      <div class="history-header">
+        <span>Recent Snippets</span>
+        <span id="history-count" class="history-count">0</span>
+      </div>
+      <ul id="history-list" class="history-list"></ul>
+    </div>
+  </div>
+
+  <script type="module" src="sidebar.js"></script>
+</body>
+</html>
